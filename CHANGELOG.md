@@ -1,5 +1,23 @@
 # Changelog
 
+## [1.7.0](https://github.com/mhajder/librenms-mcp/compare/v1.6.0...v1.7.0) (2026-02-11)
+
+
+### 🚀 Features
+
+* add alert template management tools ([#13](https://github.com/mhajder/librenms-mcp/issues/13)) ([0aa6ed2](https://github.com/mhajder/librenms-mcp/commit/0aa6ed2d018e1fc1abf244477650bd2c888d13f7))
+* refactors CI to isolate MCP Registry publishing ([#16](https://github.com/mhajder/librenms-mcp/issues/16)) ([7e81a63](https://github.com/mhajder/librenms-mcp/commit/7e81a6325912b0e80318031c9f225179f3911a78))
+
+
+### 🐛 Bug Fixes
+
+* use GET instead of POST for device_discover endpoint ([#14](https://github.com/mhajder/librenms-mcp/issues/14)) ([14338b2](https://github.com/mhajder/librenms-mcp/commit/14338b200b619888bc57bc923700d863d835878b))
+
+
+### 📚 Documentation
+
+* add missing tools ([#18](https://github.com/mhajder/librenms-mcp/issues/18)) ([7bc6ece](https://github.com/mhajder/librenms-mcp/commit/7bc6ece8a800b4836c5199fe88e1f287829aa8c2))
+
 ## [1.6.0](https://github.com/mhajder/librenms-mcp/compare/v1.5.0...v1.6.0) (2026-02-04)
 
 
